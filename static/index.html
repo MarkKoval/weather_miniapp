@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Tarasivka Weather</title>
+    <script src="https://telegram.org/js/telegram-web-app.js?61"></script>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero card">
+        <div>
+          <div class="eyebrow">Telegram Mini App</div>
+          <h1 id="cityTitle">Tarasivka, Lviv Oblast, Ukraine</h1>
+          <p class="muted">
+            Aggregated from multiple forecast models with ground weather plus wind and temperature up to 1200 m.
+          </p>
+        </div>
+        <button id="fetchButton" class="primary-button">Give me fucking weather</button>
+      </header>
+
+      <section class="timeframe-row card">
+        <button class="window-button active" data-window="next_4h">Next 4h</button>
+        <button class="window-button" data-window="next_8h">Next 8h</button>
+        <button class="window-button" data-window="next_day">Next day</button>
+        <button class="window-button" data-window="after_tomorrow">After tomorrow</button>
+      </section>
+
+      <section id="statusCard" class="status card">Press the button to load the merged forecast.</section>
+
+      <section id="summaryCard" class="card hidden"></section>
+      <section id="windCard" class="card hidden"></section>
+      <section id="profileCard" class="card hidden"></section>
+      <section id="sourcesCard" class="card hidden"></section>
+    </main>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

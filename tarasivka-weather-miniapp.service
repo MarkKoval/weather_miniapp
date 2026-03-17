@@ -1,0 +1,16 @@
+[Unit]
+Description=Tarasivka Weather Telegram Mini App
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/tarasivka_weather_miniapp
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/pi/tarasivka_weather_miniapp/.venv/bin/python /home/pi/tarasivka_weather_miniapp/app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
